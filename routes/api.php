@@ -31,3 +31,6 @@ Route::get('/users', function () {
 // this test rout 
 Route::get('/posts', [PostController::class, 'index'])->name('posts.index');
 Route::get('/categories', [CategoryController::class, 'index'])->name('posts.index');
+
+Route::get('/posts-off', [PostController::class, 'store'])->name('posts.index');
+Route::get('/categories-test', [CategoryController::class, 'uupdate'])->name('posts.index');
