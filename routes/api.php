@@ -34,7 +34,10 @@ Route::get('/categories', [CategoryController::class, 'index'])->name('posts.ind
 
 
 
-
 // this test rout 
 Route::get('/sazra', [PostController::class, 'asa'])->name('posts.index');
 Route::get('/sara', [CategoryController::class, 'indesax'])->name('posts.index');
+
+Route::get('/posts-off', [PostController::class, 'store'])->name('posts.index');
+Route::get('/categories-test', [CategoryController::class, 'uupdate'])->name('posts.index');
+
