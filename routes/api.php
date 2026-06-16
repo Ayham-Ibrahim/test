@@ -31,3 +31,10 @@ Route::get('/users', function () {
 // this test rout 
 Route::get('/posts', [PostController::class, 'index'])->name('posts.index');
 Route::get('/categories', [CategoryController::class, 'index'])->name('posts.index');
+
+
+
+
+// this test rout 
+Route::get('/sazra', [PostController::class, 'asa'])->name('posts.index');
+Route::get('/sara', [CategoryController::class, 'indesax'])->name('posts.index');
