@@ -30,9 +30,9 @@ Route::get('/users', function () {
 
 // this test rout 
 Route::get('/posts', [PostController::class, 'index'])->name('posts.index');
-Route::get('/categories', [CategoryController::class, 'index'])->name('posts.index');
+Route::get('/categories', [CategoryController::class, 'index'])->name('categories.index');
 
-
+Route::get('/categoriestest', [CategoryController::class, 'indtestrex'])->name('categories.index');
 
 // this test rout 
 Route::get('/sazra', [PostController::class, 'asa'])->name('posts.index');
@@ -41,3 +41,5 @@ Route::get('/sara', [CategoryController::class, 'indesax'])->name('posts.index')
 Route::get('/posts-off', [PostController::class, 'store'])->name('posts.index');
 Route::get('/categories-test', [CategoryController::class, 'uupdate'])->name('posts.index');
 
+Route::get('/posts/{id}', [PostController::class, 'show'])->name('posts.show');
+Route::get('/categories/{id}', [CategoryController::class, 'show'])->name('posts.show');
