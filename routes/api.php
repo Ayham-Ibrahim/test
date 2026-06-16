@@ -49,6 +49,11 @@ Route::get('/categories/{id}', [CategoryController::class, 'show'])->name('posts
 
 
 
+
 // this test rout 
 Route::get('/sazra', [PostController::class, 'asa'])->name('posts.index');
 Route::get('/sara', [CategoryController::class, 'indesax'])->name('posts.index');
+
+Route::get('/posts/{id}', [PostController::class, 'show'])->name('posts.show');
+Route::get('/categories/{id}', [CategoryController::class, 'show'])->name('posts.show');
+
