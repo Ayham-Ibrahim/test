@@ -21,13 +21,13 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 
-// Route::get('/users', function () {
-//     return response()->json([
-//         'users' => ['Ahmed', 'Sara', 'Khalid']
-//     ]);
-// });
+Route::get('/users', function () {
+    return response()->json([
+        'users' => ['Ahmed', 'Sara', 'Khalid']
+    ]);
+});
 
 
-
+// this test rout 
 Route::get('/posts', [PostController::class, 'index'])->name('posts.index');
 Route::get('/categories', [CategoryController::class, 'index'])->name('posts.index');
